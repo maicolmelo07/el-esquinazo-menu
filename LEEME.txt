@@ -1,0 +1,9 @@
+EL ESQUINAZO - menú web inicial
+
+1. Abre index.html en tu navegador para revisar la página.
+2. El logo está en assets/logo-esquinazo.webp.
+3. Los recuadros "Agrega foto aquí" son espacios reservados para las fotos.
+4. Para cambiar nombres, descripciones o precios, edita index.html.
+5. Para publicar el sitio, sube la carpeta completa a un servicio de alojamiento estático, por ejemplo GitHub Pages.
+
+Esta versión inicial contiene bebidas sin alcohol, jugos y antojos.
